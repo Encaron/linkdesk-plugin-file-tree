@@ -1,33 +1,40 @@
 {
   "version": "1",
-  "updatedAt": "2026-11-25T17:57:04.687Z",
+  "updatedAt": "2026-11-29T16:19:30.850Z",
   "plugins": [
     {
       "id": "file-tree",
       "name": "文件树",
-      "version": "1.0.43",
+      "version": "1.0.44",
       "description": "浏览和管理文件——对标 VS Code 资源管理器",
       "author": {
         "name": "Encaron"
       },
-      "icon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.43/resources/icon-bar.svg",
+      "icon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.44/resources/icon-bar.svg",
       "iconSource": "url",
-      "marketIcon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.43/resources/icon.svg",
+      "marketIcon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.44/resources/icon.svg",
       "marketIconSource": "url",
-      "minAppVersion": "0.2.20",
+      "minAppVersion": "0.2.67",
       "category": "documents",
       "categories": [
         "files"
       ],
-      "readmeUrl": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.43/README.md",
+      "readmeUrl": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.44/README.md",
       "readmeLocales": {
-        "zh": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.43/README.md",
-        "en": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.43/docs/readme/en.md"
+        "zh": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.44/README.md",
+        "en": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.44/docs/readme/en.md"
       },
-      "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-file-tree/releases/download/v1.0.43/file-tree.linkdesk-plugin",
-      "size": 61481,
-      "publishedAt": "2026-11-25T17:57:04.687Z",
+      "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-file-tree/releases/download/v1.0.44/file-tree.linkdesk-plugin",
+      "size": 61288,
+      "publishedAt": "2026-11-29T16:19:30.850Z",
       "versions": [
+        {
+          "version": "1.0.44",
+          "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-file-tree/releases/download/v1.0.44/file-tree.linkdesk-plugin",
+          "publishedAt": "2026-11-29T16:19:30.850Z",
+          "changelog": "- 命令分组声明补齐（照归一台账 v2）：26 条命令逐条补 `category` 二级分组（打开与定位 9 · 新建与编辑 7 · 路径与比较 4 · 文件夹与工作区 6）；组名英译住 `i18n/en.json`（宿主解析纪律）。\n- `minAppVersion` 0.2.20 → 0.2.67（零兼容口径，随最新壳版）。",
+          "sha256": "e5030c6f0be7627b11379af88f235408cdfeb60583333aecf052799d4c10ecee"
+        },
         {
           "version": "1.0.43",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-file-tree/releases/download/v1.0.43/file-tree.linkdesk-plugin",
@@ -60,7 +67,6 @@
           "version": "1.0.39",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-file-tree/releases/download/v1.0.39/file-tree.linkdesk-plugin",
           "publishedAt": "2026-11-25T12:09:23.960Z",
-          "changelog": "- **rename 三态判据修正**（1.0.38 实测 bug）：只给 `uri` 或只给 `newName` 不再落入行内改名，改回 **EBADARGS**（返回式信封，零副作用）；两者都不给且**无视图**时不再返回可被当成成功的 `interactive:true`，改回 **ENOVIEW**（hint：传 uri+newName 程序化，或先 open-tab file-tree）。两者都不给且有视图仍进入行内改名。",
           "sha256": "f3655b44dc71af3904c56472ee3c964fda5f637861507a67463567315cac0f15"
         },
         {
