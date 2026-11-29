@@ -1,6 +1,6 @@
 {
   "version": "1",
-  "updatedAt": "2026-11-29T16:19:30.850Z",
+  "updatedAt": "2026-11-29T16:41:09.886Z",
   "plugins": [
     {
       "id": "file-tree",
@@ -14,7 +14,7 @@
       "iconSource": "url",
       "marketIcon": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.44/resources/icon.svg",
       "marketIconSource": "url",
-      "minAppVersion": "0.2.67",
+      "minAppVersion": "0.2.68",
       "category": "documents",
       "categories": [
         "files"
@@ -25,15 +25,15 @@
         "en": "https://raw.githubusercontent.com/Encaron/linkdesk-plugin-file-tree/v1.0.44/docs/readme/en.md"
       },
       "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-file-tree/releases/download/v1.0.44/file-tree.linkdesk-plugin",
-      "size": 61288,
-      "publishedAt": "2026-11-29T16:19:30.850Z",
+      "size": 61287,
+      "publishedAt": "2026-11-29T16:41:09.886Z",
       "versions": [
         {
           "version": "1.0.44",
           "downloadUrl": "https://github.com/Encaron/linkdesk-plugin-file-tree/releases/download/v1.0.44/file-tree.linkdesk-plugin",
-          "publishedAt": "2026-11-29T16:19:30.850Z",
+          "publishedAt": "2026-11-29T16:41:09.886Z",
           "changelog": "- 命令分组声明补齐（照归一台账 v2）：26 条命令逐条补 `category` 二级分组（打开与定位 9 · 新建与编辑 7 · 路径与比较 4 · 文件夹与工作区 6）；组名英译住 `i18n/en.json`（宿主解析纪律）。\n- `minAppVersion` 0.2.20 → 0.2.67（零兼容口径，随最新壳版）。",
-          "sha256": "e5030c6f0be7627b11379af88f235408cdfeb60583333aecf052799d4c10ecee"
+          "sha256": "ac3fdf6b86883afc48d61637d317fe3406ff8a610f27e7468134c8b629279448"
         },
         {
           "version": "1.0.43",
