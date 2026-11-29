@@ -181,5 +181,9 @@
   "目标项：{ uri }；缺省 = 选择/聚焦项": "Target item: { uri }; omitted = selection/focused item",
   "要关闭的工作区根：{ uri }；缺省 = 关闭全部根": "Workspace root to close: { uri }; omitted = close all roots",
   "要比较的文件：{ uri }": "File to compare: { uri }",
-  "要与已选文件比较的文件：{ uri }": "File to compare against the selected one: { uri }"
+  "要与已选文件比较的文件：{ uri }": "File to compare against the selected one: { uri }",
+  "打开与定位": "Open & Locate",
+  "新建与编辑": "New & Edit",
+  "路径与比较": "Paths & Compare",
+  "文件夹与工作区": "Folders & Workspace"
 }
